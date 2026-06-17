@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>UBUD | Tropical Asian Sanctuary</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+
+--forest:#153B2E;
+--forest-light:#245340;
+--gold:#D9A441;
+--bamboo:#E8DCC5;
+--charcoal:#0D0F10;
+--cream:#F8F5EF;
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Manrope',sans-serif;
+
+background:var(--cream);
+
+overflow-x:hidden;
+
+color:#222;
+}
+
+/* NAVIGATION */
+
+nav{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+
+padding:24px 7%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+z-index:9999;
+
+background:rgba(13,15,16,.75);
+
+backdrop-filter:blur(15px);
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.logo{
+
+font-family:'Cinzel',serif;
+
+font-size:34px;
+
+color:var(--gold);
+
+letter-spacing:3px;
+
+}
+
+.nav-links{
+
+display:flex;
+
+gap:35px;
+
+}
+
+.nav-links a{
+
+text-decoration:none;
+
+color:white;
+
+font-weight:500;
+
+font-size:15px;
+
+letter-spacing:1px;
+
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+position:relative;
+
+overflow:hidden;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.hero-video{
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+}
+
+.hero-overlay{
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:
+
+linear-gradient(
+rgba(0,0,0,.4),
+rgba(0,0,0,.75)
+);
+
+}
+
+.hero-content{
+
+position:relative;
+
+z-index:2;
+
+max-width:1000px;
+
+padding:20px;
+
+color:white;
+
+}
+
+.hero-tag{
+
+display:inline-block;
+
+padding:12px 28px;
+
+border-radius:50px;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(15px);
+
+margin-bottom:30px;
+
+border:1px solid rgba(255,255,255,.15);
+
+}
+
+.hero-content h1{
+
+font-family:'Cinzel',serif;
+
+font-size:130px;
+
+line-height:.9;
+
+letter-spacing:8px;
+
+margin-bottom:25px;
+
+}
+
+.hero-content p{
+
+font-size:20px;
+
+line-height:2;
+
+max-width:750px;
+
+margin:auto;
+
+margin-bottom:40px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+}
+
+.btn-gold{
+
+padding:18px 35px;
+
+background:var(--gold);
+
+color:white;
+
+text-decoration:none;
+
+border-radius:60px;
+
+font-weight:600;
+
+}
+
+.btn-outline{
+
+padding:18px 35px;
+
+border:2px solid white;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:60px;
+
+font-weight:600;
+
+}
+
+/* BAMBOO GATE */
+
+.bamboo-gate{
+
+padding:60px 7%;
+
+background:var(--forest);
+
+color:white;
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:30px;
+
+}
+
+.gate-card{
+
+text-align:center;
+
+padding:25px;
+
+border-left:1px solid rgba(255,255,255,.15);
+
+}
+
+.gate-card:first-child{
+
+border-left:none;
+
+}
+
+.gate-card h2{
+
+font-family:'Cinzel',serif;
+
+font-size:42px;
+
+color:var(--gold);
+
+margin-bottom:10px;
+
+}
+
+/* SANCTUARY SECTION */
+
+.section{
+
+padding:120px 7%;
+
+}
+
+.sanctuary{
+
+display:grid;
+
+grid-template-columns:55% 45%;
+
+gap:60px;
+
+align-items:center;
+
+}
+
+.sanctuary-image{
+
+position:relative;
+
+height:700px;
+
+overflow:hidden;
+
+border-radius:40px;
+
+}
+
+.sanctuary-image img{
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+}
+
+.sanctuary-content h5{
+
+color:var(--gold);
+
+letter-spacing:3px;
+
+margin-bottom:15px;
+
+}
+
+.sanctuary-content h2{
+
+font-family:'Cinzel',serif;
+
+font-size:72px;
+
+line-height:1;
+
+margin-bottom:25px;
+
+color:var(--forest);
+
+}
+
+.sanctuary-content p{
+
+line-height:2;
+
+font-size:17px;
+
+color:#555;
+
+margin-bottom:25px;
+
+}
+
+.sanctuary-quote{
+
+padding:30px;
+
+background:white;
+
+border-radius:25px;
+
+border-left:6px solid var(--gold);
+
+box-shadow:0 20px 50px rgba(0,0,0,.06);
+
+font-style:italic;
+
+}
+
+/* FLOATING ISLANDS */
+
+.island-zone{
+
+margin-top:100px;
+
+}
+
+.island-title{
+
+text-align:center;
+
+margin-bottom:70px;
+
+}
+
+.island-title h2{
+
+font-family:'Cinzel',serif;
+
+font-size:70px;
+
+color:var(--forest);
+
+}
+
+.island-path{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:30px;
+
+}
+
+.island{
+
+height:380px;
+
+position:relative;
+
+overflow:hidden;
+
+border-radius:40px;
+
+}
+
+.island img{
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+transition:.7s;
+
+}
+
+.island:hover img{
+
+transform:scale(1.08);
+
+}
+
+.island-overlay{
+
+position:absolute;
+
+bottom:0;
+left:0;
+
+width:100%;
+
+padding:35px;
+
+background:linear-gradient(
+transparent,
+rgba(0,0,0,.9)
+);
+
+color:white;
+
+}
+
+.island-overlay h3{
+
+font-family:'Cinzel',serif;
+
+font-size:40px;
+
+margin-bottom:10px;
+
+}
+
+/* MOBILE */
+
+@media(max-width:1100px){
+
+.hero-content h1{
+
+font-size:75px;
+
+}
+
+.sanctuary{
+
+grid-template-columns:1fr;
+
+}
+
+.island-path{
+
+grid-template-columns:1fr;
+
+}
+
+.bamboo-gate{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.nav-links{
+
+display:none;
+
+}
+
+.hero-content h1{
+
+font-size:55px;
+
+}
+
+.hero-content p{
+
+font-size:16px;
+
+}
+
+.sanctuary-content h2{
+
+font-size:42px;
+
+}
+
+.island-title h2{
+
+font-size:42px;
+
+}
+
+.bamboo-gate{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+UBUD
+</div>
+
+<div class="nav-links">
+
+<a href="#home">HOME</a>
+<a href="#sanctuary">SANCTUARY</a>
+<a href="#islands">ISLANDS</a>
+<a href="#menu">MENU</a>
+
+</div>
+
+</nav>
+
+<!-- ZEN GATE -->
+
+<section class="hero" id="home">
+
+<img
+class="hero-video"
+src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=1800&auto=format&fit=crop"
+>
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+<div class="hero-tag">
+TROPICAL ASIAN SANCTUARY • INDORE
+</div>
+
+<h1>
+UBUD
+</h1>
+
+<p>
+A destination inspired by Bali, Japan and Southeast Asia.
+Experience sushi, dim sum, wok cuisine, handcrafted cocktails
+and immersive dining in a sanctuary of flavors.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#menu" class="btn-gold">
+ENTER THE SANCTUARY
+</a>
+
+<a href="tel:09826799929" class="btn-outline">
+RESERVE NOW
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BAMBOO GATE -->
+
+<div class="bamboo-gate">
+
+<div class="gate-card">
+
+<h2>50+</h2>
+
+<p>
+Asian Signatures
+</p>
+
+</div>
+
+<div class="gate-card">
+
+<h2>12+</h2>
+
+<p>
+Sushi Varieties
+</p>
+
+</div>
+
+<div class="gate-card">
+
+<h2>20+</h2>
+
+<p>
+Signature Cocktails
+</p>
+
+</div>
+
+<div class="gate-card">
+
+<h2>UBUD</h2>
+
+<p>
+Luxury Dining
+</p>
+
+</div>
+
+</div>
+
+<!-- SANCTUARY -->
+
+<section class="section" id="sanctuary">
+
+<div class="sanctuary">
+
+<div class="sanctuary-image">
+
+<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=1800&auto=format&fit=crop">
+
+</div>
+
+<div class="sanctuary-content">
+
+<h5>WELCOME TO UBUD</h5>
+
+<h2>
+WHERE ASIA
+MEETS ART
+</h2>
+
+<p>
+Inspired by the cultural richness of Bali and the culinary
+precision of Japan, UBUD brings together sushi, dim sum,
+Asian grills, wok creations and signature cocktails into
+an unforgettable dining journey.
+</p>
+
+<p>
+Every corner is designed as a sanctuary where food,
+ambience and storytelling come together.
+</p>
+
+<div class="sanctuary-quote">
+
+“Every meal should feel like a journey through Asia.”
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FLOATING ISLANDS -->
+
+<div class="island-zone" id="islands">
+
+<div class="island-title">
+
+<h2>
+CULINARY ISLANDS
+</h2>
+
+</div>
+
+<div class="island-path">
+
+<div class="island">
+
+<img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=1800&auto=format&fit=crop">
+
+<div class="island-overlay">
+
+<h3>Sushi Island</h3>
+
+<p>
+Nigiri • Sashimi • Maki Rolls
+</p>
+
+</div>
+
+</div>
+
+<div class="island">
+
+<img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=1800&auto=format&fit=crop">
+
+<div class="island-overlay">
+
+<h3>Dim Sum Pavilion</h3>
+
+<p>
+Asian Small Plates & Steam Baskets
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PART 2 STARTS HERE -->
+<section class="section" id="menu">
+
+<div class="island-title">
+
+<h2>
+THE ASIAN JOURNEY
+</h2>
+
+<p style="
+max-width:800px;
+margin:auto;
+line-height:2;
+color:#666;
+margin-top:15px;
+">
+Travel through the flavors of Japan, Thailand, China and Southeast Asia.
+Each pavilion reveals a unique culinary experience.
+</p>
+
+</div>
+
+<!-- SUSHI ISLAND -->
+
+<div class="experience-block">
+
+<div class="experience-text">
+
+<span class="experience-number">
+01
+</span>
+
+<h2>
+SUSHI ISLAND
+</h2>
+
+<p>
+Handcrafted sushi, nigiri and maki rolls inspired by traditional Japanese techniques.
+</p>
+
+</div>
+
+<div class="experience-menu">
+
+<div class="menu-pill">
+<span>Salmon Nigiri</span>
+<strong>₹425</strong>
+</div>
+
+<div class="menu-pill">
+<span>Tuna Nigiri</span>
+<strong>₹445</strong>
+</div>
+
+<div class="menu-pill">
+<span>California Roll</span>
+<strong>₹525</strong>
+</div>
+
+<div class="menu-pill">
+<span>Tempura Roll</span>
+<strong>₹595</strong>
+</div>
+
+<div class="menu-pill">
+<span>Dragon Roll</span>
+<strong>₹695</strong>
+</div>
+
+<div class="menu-pill">
+<span>Avocado Maki</span>
+<strong>₹395</strong>
+</div>
+
+</div>
+
+</div>
+
+<!-- IMAGE DIVIDER -->
+
+<div class="floating-scene">
+
+<img
+src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=1800&auto=format&fit=crop"
+alt="Sushi">
+
+<div class="scene-overlay">
+
+<h2>
+Mastered With Precision
+</h2>
+
+</div>
+
+</div>
+
+<!-- DIM SUM PAVILION -->
+
+<div class="experience-block reverse">
+
+<div class="experience-text">
+
+<span class="experience-number">
+02
+</span>
+
+<h2>
+DIM SUM PAVILION
+</h2>
+
+<p>
+Steamed, fried and handcrafted bites inspired by Asian street markets.
+</p>
+
+</div>
+
+<div class="experience-menu">
+
+<div class="menu-pill">
+<span>Veg Crystal Dumplings</span>
+<strong>₹345</strong>
+</div>
+
+<div class="menu-pill">
+<span>Chicken Siu Mai</span>
+<strong>₹395</strong>
+</div>
+
+<div class="menu-pill">
+<span>Prawn Har Gao</span>
+<strong>₹495</strong>
+</div>
+
+<div class="menu-pill">
+<span>Truffle Edamame Dumpling</span>
+<strong>₹525</strong>
+</div>
+
+<div class="menu-pill">
+<span>Chicken Bao</span>
+<strong>₹425</strong>
+</div>
+
+<div class="menu-pill">
+<span>Mushroom Bao</span>
+<strong>₹395</strong>
+</div>
+
+</div>
+
+</div>
+
+<!-- WOK THEATRE -->
+
+<div class="experience-block">
+
+<div class="experience-text">
+
+<span class="experience-number">
+03
+</span>
+
+<h2>
+WOK FIRE THEATRE
+</h2>
+
+<p>
+Flames, smoke and bold Asian flavors brought together in our signature wok kitchen.
+</p>
+
+</div>
+
+<div class="experience-menu">
+
+<div class="menu-pill">
+<span>Kung Pao Chicken</span>
+<strong>₹595</strong>
+</div>
+
+<div class="menu-pill">
+<span>Chilli Basil Chicken</span>
+<strong>₹625</strong>
+</div>
+
+<div class="menu-pill">
+<span>Thai Green Curry</span>
+<strong>₹575</strong>
+</div>
+
+<div class="menu-pill">
+<span>Thai Red Curry</span>
+<strong>₹595</strong>
+</div>
+
+<div class="menu-pill">
+<span>Wok Tossed Vegetables</span>
+<strong>₹495</strong>
+</div>
+
+<div class="menu-pill">
+<span>Black Pepper Tofu</span>
+<strong>₹545</strong>
+</div>
+
+</div>
+
+</div>
+
+<div class="floating-scene">
+
+<img
+src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1800&auto=format&fit=crop"
+alt="Asian Dining">
+
+<div class="scene-overlay">
+
+<h2>
+The Art Of Asian Cuisine
+</h2>
+
+</div>
+
+</div>
+
+<!-- NOODLE DISTRICT -->
+
+<div class="experience-block reverse">
+
+<div class="experience-text">
+
+<span class="experience-number">
+04
+</span>
+
+<h2>
+NOODLE DISTRICT
+</h2>
+
+<p>
+A celebration of ramen, noodles and Asian comfort bowls.
+</p>
+
+</div>
+
+<div class="experience-menu">
+
+<div class="menu-pill">
+<span>Chicken Ramen</span>
+<strong>₹595</strong>
+</div>
+
+<div class="menu-pill">
+<span>Miso Ramen</span>
+<strong>₹565</strong>
+</div>
+
+<div class="menu-pill">
+<span>Veg Ramen</span>
+<strong>₹525</strong>
+</div>
+
+<div class="menu-pill">
+<span>Hakka Noodles</span>
+<strong>₹425</strong>
+</div>
+
+<div class="menu-pill">
+<span>Schezwan Noodles</span>
+<strong>₹465</strong>
+</div>
+
+<div class="menu-pill">
+<span>Udon Noodles</span>
+<strong>₹595</strong>
+</div>
+
+</div>
+
+</div>
+
+<!-- COCKTAIL GARDEN -->
+
+<div class="experience-block">
+
+<div class="experience-text">
+
+<span class="experience-number">
+05
+</span>
+
+<h2>
+COCKTAIL GARDEN
+</h2>
+
+<p>
+Signature cocktails and handcrafted mocktails inspired by tropical Asia.
+</p>
+
+</div>
+
+<div class="experience-menu">
+
+<div class="menu-pill">
+<span>Lychee Martini</span>
+<strong>₹695</strong>
+</div>
+
+<div class="menu-pill">
+<span>Yuzu Sour</span>
+<strong>₹725</strong>
+</div>
+
+<div class="menu-pill">
+<span>Tropical UBUD</span>
+<strong>₹745</strong>
+</div>
+
+<div class="menu-pill">
+<span>Virgin Mojito</span>
+<strong>₹295</strong>
+</div>
+
+<div class="menu-pill">
+<span>Mango Cooler</span>
+<strong>₹325</strong>
+</div>
+
+<div class="menu-pill">
+<span>Passion Fruit Fizz</span>
+<strong>₹345</strong>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.experience-block{
+
+display:grid;
+
+grid-template-columns:35% 65%;
+
+gap:50px;
+
+margin-bottom:120px;
+
+align-items:start;
+}
+
+.experience-number{
+
+font-family:'Cinzel',serif;
+
+font-size:90px;
+
+color:#d8c08c;
+
+display:block;
+
+margin-bottom:10px;
+}
+
+.experience-text h2{
+
+font-family:'Cinzel',serif;
+
+font-size:58px;
+
+line-height:1;
+
+margin-bottom:20px;
+
+color:var(--forest);
+}
+
+.experience-text p{
+
+line-height:2;
+
+color:#666;
+}
+
+.experience-menu{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:15px;
+}
+
+.menu-pill{
+
+background:white;
+
+padding:24px;
+
+border-radius:22px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+box-shadow:0 15px 35px rgba(0,0,0,.05);
+
+border:1px solid rgba(0,0,0,.05);
+}
+
+.menu-pill strong{
+
+color:var(--gold);
+
+font-size:20px;
+}
+
+.floating-scene{
+
+height:500px;
+
+overflow:hidden;
+
+border-radius:50px;
+
+position:relative;
+
+margin-bottom:120px;
+}
+
+.floating-scene img{
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+}
+
+.scene-overlay{
+
+position:absolute;
+
+bottom:0;
+left:0;
+
+width:100%;
+
+padding:50px;
+
+background:linear-gradient(
+transparent,
+rgba(0,0,0,.85)
+);
+
+color:white;
+}
+
+.scene-overlay h2{
+
+font-family:'Cinzel',serif;
+
+font-size:60px;
+}
+
+@media(max-width:1100px){
+
+.experience-block{
+grid-template-columns:1fr;
+}
+
+.experience-menu{
+grid-template-columns:1fr;
+}
+
+.scene-overlay h2{
+font-size:38px;
+}
+
+.experience-text h2{
+font-size:42px;
+}
+
+}
+
+</style>
+
+<!-- PART 3 STARTS HERE -->
+<section class="section" id="contact">
+
+<div class="island-title">
+
+<h2>
+RESERVATION PAVILION
+</h2>
+
+<p style="
+max-width:700px;
+margin:auto;
+line-height:2;
+color:#666;
+margin-top:15px;
+">
+Step into the UBUD sanctuary and reserve your table for an unforgettable Pan-Asian dining experience.
+</p>
+
+</div>
+
+<div class="pavilion-layout">
+
+<div class="pavilion-card">
+
+<span class="pavilion-tag">
+UBUD • INDORE
+</span>
+
+<h2>
+Reserve Your Experience
+</h2>
+
+<p>
+Discover handcrafted sushi, premium dim sums, signature cocktails, Asian wok specialties and immersive tropical dining.
+</p>
+
+<div class="info-box">
+
+<div class="info-item">
+📍 309/4, Jhalariya, Madhya Pradesh 452016
+</div>
+
+<div class="info-item">
+📞 09826799929
+</div>
+
+<div class="info-item">
+🕒 Open Daily
+</div>
+
+<div class="info-item">
+🍣 Pan Asian • Sushi • Dim Sum • Cocktails
+</div>
+
+</div>
+
+<div class="action-buttons">
+
+<a
+href="tel:09826799929"
+class="reserve-btn">
+
+Call Now
+
+</a>
+
+<a
+href="https://wa.me/919826799929?text=Hi%20UBUD%2C%20I%20would%20like%20to%20reserve%20a%20table."
+target="_blank"
+class="whatsapp-btn">
+
+WhatsApp
+
+</a>
+
+</div>
+
+</div>
+
+<div class="pavilion-image">
+
+<img
+src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800&auto=format&fit=crop"
+alt="UBUD Restaurant">
+
+</div>
+
+</div>
+
+<!-- MAP -->
+
+<div class="zen-map">
+
+<iframe
+src="https://maps.google.com/maps?q=Jhalariya%20Indore&t=&z=15&ie=UTF8&iwloc=&output=embed"
+loading="lazy"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-logo">
+UBUD
+</div>
+
+<p class="footer-subtitle">
+Tropical Asian Sanctuary • Indore
+</p>
+
+<div class="footer-links">
+
+<a href="#home">Home</a>
+<a href="#sanctuary">Sanctuary</a>
+<a href="#islands">Islands</a>
+<a href="#menu">Menu</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+<div class="footer-copy">
+© 2025 UBUD. All Rights Reserved.
+</div>
+
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a
+href="https://wa.me/919826799929?text=Hi%20UBUD%2C%20I%20would%20like%20to%20reserve%20a%20table."
+target="_blank"
+class="floating-whatsapp">
+
+💬
+
+</a>
+
+<!-- FLOATING CALL -->
+
+<a
+href="tel:09826799929"
+class="floating-call">
+
+📞
+
+</a>
+
+<style>
+
+/* PAVILION */
+
+.pavilion-layout{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:40px;
+
+align-items:center;
+
+margin-bottom:80px;
+}
+
+.pavilion-card{
+
+background:white;
+
+padding:60px;
+
+border-radius:40px;
+
+box-shadow:0 20px 60px rgba(0,0,0,.06);
+}
+
+.pavilion-tag{
+
+display:inline-block;
+
+padding:10px 20px;
+
+background:#f4ead5;
+
+color:var(--gold);
+
+border-radius:50px;
+
+margin-bottom:20px;
+
+font-weight:600;
+}
+
+.pavilion-card h2{
+
+font-family:'Cinzel',serif;
+
+font-size:58px;
+
+line-height:1;
+
+color:var(--forest);
+
+margin-bottom:20px;
+}
+
+.pavilion-card p{
+
+line-height:2;
+
+color:#666;
+
+margin-bottom:25px;
+}
+
+.info-box{
+
+display:flex;
+
+flex-direction:column;
+
+gap:15px;
+}
+
+.info-item{
+
+padding:16px 20px;
+
+background:#faf7f0;
+
+border-radius:15px;
+}
+
+.action-buttons{
+
+display:flex;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+margin-top:30px;
+}
+
+.reserve-btn{
+
+padding:16px 28px;
+
+background:var(--forest);
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+}
+
+.whatsapp-btn{
+
+padding:16px 28px;
+
+background:#25D366;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+}
+
+.pavilion-image{
+
+height:700px;
+
+overflow:hidden;
+
+border-radius:40px;
+}
+
+.pavilion-image img{
+
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* MAP */
+
+.zen-map{
+
+height:500px;
+
+overflow:hidden;
+
+border-radius:40px;
+}
+
+.zen-map iframe{
+
+width:100%;
+height:100%;
+
+border:none;
+}
+
+/* FOOTER */
+
+footer{
+
+margin-top:120px;
+
+background:var(--charcoal);
+
+color:white;
+
+padding:100px 7%;
+
+text-align:center;
+}
+
+.footer-logo{
+
+font-family:'Cinzel',serif;
+
+font-size:80px;
+
+letter-spacing:5px;
+
+color:var(--gold);
+
+margin-bottom:15px;
+}
+
+.footer-subtitle{
+
+opacity:.8;
+
+margin-bottom:40px;
+}
+
+.footer-links{
+
+display:flex;
+
+justify-content:center;
+
+gap:35px;
+
+flex-wrap:wrap;
+
+margin-bottom:35px;
+}
+
+.footer-links a{
+
+text-decoration:none;
+
+color:white;
+}
+
+.footer-copy{
+
+opacity:.6;
+}
+
+/* FLOATING BUTTONS */
+
+.floating-whatsapp{
+
+position:fixed;
+
+right:25px;
+bottom:110px;
+
+width:75px;
+height:75px;
+
+background:#25D366;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+font-size:30px;
+
+text-decoration:none;
+
+z-index:9999;
+
+box-shadow:0 20px 40px rgba(37,211,102,.35);
+}
+
+.floating-call{
+
+position:fixed;
+
+right:25px;
+bottom:25px;
+
+width:75px;
+height:75px;
+
+background:var(--gold);
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+align-items:center;
+
+font-size:30px;
+
+text-decoration:none;
+
+z-index:9999;
+
+box-shadow:0 20px 40px rgba(217,164,65,.35);
+}
+
+/* ANIMATIONS */
+
+.reveal{
+
+opacity:0;
+
+transform:translateY(50px);
+
+transition:.8s ease;
+}
+
+.reveal.show{
+
+opacity:1;
+
+transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+.pavilion-layout{
+
+grid-template-columns:1fr;
+}
+
+.pavilion-image{
+
+height:450px;
+}
+
+.pavilion-card h2{
+
+font-size:42px;
+}
+
+.footer-logo{
+
+font-size:50px;
+}
+
+}
+
+</style>
+
+<script>
+
+/* REVEAL ANIMATION */
+
+const observer =
+new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add('show');
+
+}
+
+});
+
+},{
+threshold:.15
+});
+
+document
+.querySelectorAll(
+'.menu-pill,.island,.pavilion-card,.floating-scene'
+)
+.forEach(el=>{
+
+el.classList.add('reveal');
+
+observer.observe(el);
+
+});
+
+</script>
+
+</body>
+</html>
